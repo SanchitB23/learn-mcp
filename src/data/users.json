@@ -1,0 +1,70 @@
+[
+  {
+    "id": "1",
+    "name": "sdfsdf",
+    "email": "sdf",
+    "address": "sdf",
+    "phone": "32"
+  },
+  {
+    "id": "2",
+    "name": "John Doe",
+    "email": "john.doe@example.com",
+    "address": "123 Main St, Anytown",
+    "phone": "555-1234"
+  },
+  {
+    "id": "3",
+    "name": "Test User",
+    "email": "test@mcp.com",
+    "address": "456 Test Ave, Sampletown",
+    "phone": "555-5678"
+  },
+  {
+    "id": "4",
+    "name": "Emily Carter",
+    "email": "emily.carter82@example.com",
+    "address": "742 Maplewood Drive, Springfield, IL 62704",
+    "phone": "(217) 555-0198"
+  },
+  {
+    "id": "5",
+    "name": "Random User",
+    "email": "random@example.com"
+  },
+  {
+    "id": "6",
+    "name": "Random User",
+    "email": "random@example.com"
+  },
+  {
+    "id": "7",
+    "name": "Random User",
+    "email": "random@example.com"
+  },
+  {
+    "id": "8",
+    "name": "Random User",
+    "email": "random@example.com"
+  },
+  {
+    "id": "9",
+    "name": "Random User",
+    "email": "random@example.com"
+  },
+  {
+    "id": "10",
+    "name": "Random User",
+    "email": "random@example.com"
+  },
+  {
+    "id": "11",
+    "name": "Random User",
+    "email": "random@example.com"
+  },
+  {
+    "id": "12",
+    "name": "Random User",
+    "email": "random@example.com"
+  }
+]
